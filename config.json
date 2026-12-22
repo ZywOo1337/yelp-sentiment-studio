@@ -1,0 +1,17 @@
+{
+  "split_seed": 2026,
+  "train_size": 20000,
+  "validation_size": 5000,
+  "max_features": 40000,
+  "max_vocab": 30000,
+  "max_len": 256,
+  "embedding_dim": 50,
+  "filters": 64,
+  "dropout": 0.5,
+  "batch_size": 128,
+  "epochs": 12,
+  "patience": 3,
+  "learning_rate": 0.001,
+  "cnn_seeds": [42, 52, 62],
+  "learning_curve_sizes": [2000, 5000, 10000, 20000]
+}

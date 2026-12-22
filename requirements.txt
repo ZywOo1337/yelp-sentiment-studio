@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.7.2
+torch==2.5.1
+joblib>=1.4,<2
+matplotlib>=3.8,<4
+
+# Report regeneration only; the ready-to-use Word report is already included.
+python-docx==1.2.0
+lxml>=5,<7
+PyMuPDF>=1.24,<2
